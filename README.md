@@ -9,6 +9,8 @@ The site presents selected software projects, practical areas of work and a litt
 | Project | Description | Status |
 |---|---|---|
 | [TailorBook](https://github.com/dantechwebdev/TailorBook) | Offline-first mobile workspace for tailors, built with Expo, React Native, TypeScript and SQLite. | In development |
+
+The portfolio includes genuine TailorBook app screenshots from the new-order measurements, delivery scheduling and TailorStudio concept screens. These are presented as mobile product previews, not simulated UI.
 | [Velora](https://github.com/dantechwebdev/velora-store) | Next.js storefront and WordPress/WooCommerce operations architecture. | In development; live commerce integration not yet verified |
 | [Divine Grace Montessori](https://github.com/dantechwebdev/divinegracemontessori) | Responsive multi-page school website proposal/demo. | Demonstration |
 | [Inspira](https://github.com/dantechwebdev/inspira) | AI content discovery product exploration. | Concept |
