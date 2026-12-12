@@ -1,16 +1,53 @@
-# React + Vite
+# Daniel Dev | Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal portfolio for **Daniel**, a software developer and ICT educator based in Nigeria.
 
-Currently, two official plugins are available:
+The site presents selected software projects, practical areas of work and a little context about the person behind them.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Featured work
 
-## React Compiler
+| Project | Description | Status |
+|---|---|---|
+| [TailorBook](https://github.com/dantechwebdev/TailorBook) | Offline-first mobile workspace for tailors, built with Expo, React Native, TypeScript and SQLite. | In development |
+| [Velora](https://github.com/dantechwebdev/velora-store) | Next.js storefront and WordPress/WooCommerce operations architecture. | In development; live commerce integration not yet verified |
+| [Divine Grace Montessori](https://github.com/dantechwebdev/divinegracemontessori) | Responsive multi-page school website proposal/demo. | Demonstration |
+| [Inspira](https://github.com/dantechwebdev/inspira) | AI content discovery product exploration. | Concept |
+| [HotelDesk](https://github.com/dantechwebdev/HotelDesk-App) | Hotel-focused web application project. | Project repository |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Project descriptions are intentionally conservative. A repository or demonstration should not be mistaken for a production deployment.
 
-## Expanding the ESLint configuration
+## Built with
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- CSS
+- Responsive, accessible layout
+- No UI component framework required
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+Create a production build:
+
+```bash
+npm run build
+npm run preview
+```
+
+## Deployment
+
+This repository is configured as a Vite application. It can be deployed to GitHub Pages, Cloudflare Pages, Netlify or another static host.
+
+For GitHub Pages, configure the repository's Pages source to **GitHub Actions** after adding the deployment workflow.
+
+## Contact
+
+- GitHub: [@dantechwebdev](https://github.com/dantechwebdev)
+
+## Note
+
+This portfolio is a living record. Project status, features and links should be updated as the work evolves.
