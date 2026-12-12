@@ -12,6 +12,23 @@ const projects = [
     mark: "TB",
     tone: "mint",
     featured: true,
+    screenshots: [
+      {
+        src: "https://i.ibb.co/n8tpgcx4/Screenshot-20261212-192113.png",
+        alt: "TailorBook new-order measurements screen",
+        label: "Measurements",
+      },
+      {
+        src: "https://i.ibb.co/wNF54Sgv/Screenshot-20261212-192121.png",
+        alt: "TailorBook delivery scheduling screen",
+        label: "Delivery",
+      },
+      {
+        src: "https://i.ibb.co/7tfzJjpP/Screenshot-20261212-192310.png",
+        alt: "TailorBook TailorStudio garment concept screen",
+        label: "TailorStudio",
+      },
+    ],
   },
   {
     number: "02",
@@ -85,11 +102,28 @@ function GithubMark() {
 function ProjectCard({ project }) {
   return (
     <article className={`project-card ${project.featured ? "project-featured" : ""}`}>
-      <div className={`project-art art-${project.tone}`}>
-        <span className="project-index">{project.number} / SELECTED WORK</span>
-        <span className="project-monogram">{project.mark}</span>
-        <span className="art-caption">BUILT WITH INTENTION</span>
-      </div>
+      {project.featured ? (
+        <div className={`project-art project-showcase art-${project.tone}`}>
+          <span className="project-index">{project.number} / SELECTED WORK</span>
+          <div className="screen-gallery">
+            {project.screenshots.map((screen) => (
+              <figure className="screen-preview" key={screen.label}>
+                <div className="screen-device">
+                  <img src={screen.src} alt={screen.alt} loading="lazy" />
+                </div>
+                <figcaption>{screen.label}</figcaption>
+              </figure>
+            ))}
+          </div>
+          <span className="art-caption">REAL PRODUCT SCREENS</span>
+        </div>
+      ) : (
+        <div className={`project-art art-${project.tone}`}>
+          <span className="project-index">{project.number} / SELECTED WORK</span>
+          <span className="project-monogram">{project.mark}</span>
+          <span className="art-caption">BUILT WITH INTENTION</span>
+        </div>
+      )}
       <div className="project-content">
         <div className="project-meta">{project.kind}</div>
         <div className="project-title-row">
