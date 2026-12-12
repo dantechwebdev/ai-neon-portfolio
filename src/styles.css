@@ -201,3 +201,70 @@ button { font: inherit; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+
+/* Authentic TailorBook product screenshots */
+.project-showcase {
+  padding: 58px 24px 42px;
+  background:
+    radial-gradient(circle at 50% 42%, #f7fff0 0, #e4efd9 42%, #d4e3ca 100%);
+}
+.screen-gallery {
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: clamp(9px, 1.8vw, 20px);
+}
+.screen-preview {
+  width: min(29%, 164px);
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+.screen-device {
+  width: 100%;
+  aspect-ratio: 9 / 19.2;
+  overflow: hidden;
+  border: 5px solid #20251f;
+  border-radius: 19px;
+  background: #fff;
+  box-shadow: 0 16px 30px #2735222b, 0 2px 4px #2735221c;
+}
+.screen-device img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+.screen-preview:nth-child(2) {
+  transform: translateY(-12px);
+}
+.screen-preview figcaption {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: .07em;
+  color: #53634c;
+  text-align: center;
+}
+.project-showcase .art-caption {
+  color: #64735d;
+}
+@media (max-width: 900px) {
+  .project-showcase { padding-inline: 18px; }
+  .screen-preview { width: min(30%, 150px); }
+}
+@media (max-width: 680px) {
+  .project-featured .project-showcase {
+    min-height: 0;
+    padding: 58px 12px 42px;
+  }
+  .screen-gallery { gap: 8px; }
+  .screen-preview { width: 30%; gap: 8px; }
+  .screen-device { border-width: 4px; border-radius: 14px; }
+  .screen-preview figcaption { font-size: 8px; letter-spacing: .02em; }
+}
