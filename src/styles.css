@@ -277,3 +277,16 @@ button { font: inherit; }
 .visual-core.portrait-core { width: min(310px, 76%); height: auto; aspect-ratio: 1; border-radius: 50%; overflow: hidden; background: #dce9d1; transform: none; box-shadow: 0 22px 55px #b6d78d66; position: relative; }
 .visual-core.portrait-core img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .visual-core.portrait-core .portrait-label { position: absolute; bottom: 16px; left: 50%; transform: translateX(-50%); white-space: nowrap; background: #1e2420d9; color: #b9f36b; border-radius: 99px; padding: 7px 12px; font-family: var(--mono); font-size: 8px; letter-spacing: .08em; }
+
+/* Transparent portrait treatment for the hero and professional CV profile */
+.visual-core.portrait-core { width: min(390px, 92%); height: 100%; aspect-ratio: auto; border-radius: 0; overflow: visible; background: transparent; transform: none; box-shadow: none; }
+.visual-core.portrait-core img { width: 100%; height: 100%; object-fit: contain; object-position: center bottom; filter: drop-shadow(0 20px 30px #9cb98644); }
+.visual-core.portrait-core .portrait-label { bottom: 8px; }
+.about-profile, .cv-profile { display: grid; grid-template-columns: minmax(220px, .55fr) 1fr; align-items: center; gap: 55px; margin: 35px 0 60px; }
+.about-portrait { min-height: 300px; display: grid; place-items: center; background: radial-gradient(ellipse at 50% 65%, #dce9d1 0, #e9ece3 55%, transparent 76%); border-radius: 18px; overflow: hidden; }
+.about-portrait img { display: block; width: 100%; max-height: 390px; object-fit: contain; object-position: center bottom; }
+.cv-profile img { width: 100%; max-height: 420px; object-fit: contain; object-position: center bottom; background: radial-gradient(ellipse at 50% 65%, #dce9d1 0, #e9ece3 60%, transparent 78%); border-radius: 16px; }
+.cv-profile .page-title { font-size: clamp(46px, 6vw, 72px); }
+.cv-profile .page-intro { margin-bottom: 25px; }
+.cv-note { color: #737b71; font-size: 13px; line-height: 1.8; margin: 25px 0 65px; }
+@media(max-width:680px){ .visual-core.portrait-core { width: min(300px, 88%); } .about-profile, .cv-profile { grid-template-columns: 1fr; gap: 24px; margin: 25px 0 40px; } .about-portrait { min-height: 230px; max-height: 300px; } .about-portrait img { max-height: 300px; } .cv-profile img { max-height: 300px; } }
