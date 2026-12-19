@@ -1,55 +1,23 @@
 # Daniel Dev | Portfolio
 
-A personal portfolio for **Daniel**, a software developer and ICT educator based in Nigeria.
+Responsive multi-page portfolio for Daniel, a software developer and ICT educator in Nigeria.
 
-The site presents selected software projects, practical areas of work and a little context about the person behind them.
+Pages: Home, Work, About, Services, Contact and individual project case studies covering problem, approach, focus and current status.
 
-## Featured work
+Projects: TailorBook, Velora, Divine Grace Montessori, Inspira and HotelDesk. Statuses distinguish development, concepts and demos from finished production products.
 
-| Project | Description | Status |
-|---|---|---|
-| [TailorBook](https://github.com/dantechwebdev/TailorBook) | Offline-first mobile workspace for tailors, built with Expo, React Native, TypeScript and SQLite. | In development |
-
-The portfolio includes genuine TailorBook app screenshots from the new-order measurements, delivery scheduling and TailorStudio concept screens. These are presented as mobile product previews, not simulated UI.
-| [Velora](https://github.com/dantechwebdev/velora-store) | Next.js storefront and WordPress/WooCommerce operations architecture. | In development; live commerce integration not yet verified |
-| [Divine Grace Montessori](https://github.com/dantechwebdev/divinegracemontessori) | Responsive multi-page school website proposal/demo. | Demonstration |
-| [Inspira](https://github.com/dantechwebdev/inspira) | AI content discovery product exploration. | Concept |
-| [HotelDesk](https://github.com/dantechwebdev/HotelDesk-App) | Hotel-focused web application project. | Project repository |
-
-Project descriptions are intentionally conservative. A repository or demonstration should not be mistaken for a production deployment.
-
-## Built with
-
-- React
-- Vite
-- CSS
-- Responsive, accessible layout
-- No UI component framework required
+Built with React, Vite, responsive CSS, Vercel route rewrite and WhatsApp click-to-chat.
 
 ## Run locally
-
 ```bash
 npm install
 npm run dev
-```
-
-Create a production build:
-
-```bash
 npm run build
 npm run preview
 ```
 
-## Deployment
+## Deploy to Vercel
+Import this repository into Vercel. Use Vite preset, build command `npm run build`, output directory `dist`. Root paths and Vercel rewrite support direct page and case-study URLs.
 
-This repository is configured as a Vite application. It can be deployed to GitHub Pages, Cloudflare Pages, Netlify or another static host.
-
-For GitHub Pages, configure the repository's Pages source to **GitHub Actions** after adding the deployment workflow.
-
-## Contact
-
-- GitHub: [@dantechwebdev](https://github.com/dantechwebdev)
-
-## Note
-
-This portfolio is a living record. Project status, features and links should be updated as the work evolves.
+WhatsApp: https://wa.me/2349019758019
+GitHub: https://github.com/dantechwebdev
